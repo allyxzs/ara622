@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.venv/
+ara622-fila.json
